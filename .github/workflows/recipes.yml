@@ -28,12 +28,12 @@ permissions:
 
 jobs:
   recipes:
-    # nanoidp-recipes v2
-    uses: cdelmonte-zg/nanoidp-recipes/.github/workflows/run-recipes.yml@0fa78ea435b7066a3a8a4e45f0ae100808815f6e
+    # nanoidp-recipes v3
+    uses: cdelmonte-zg/nanoidp-recipes/.github/workflows/run-recipes.yml@b3e8ef3accf4356e7c9ec5657370b9c315a72219
     with:
       # github.sha is what the other workflows test too: on a pull request,
       # the merge of its head into the base, which this repository holds
       # also for a pull request from a fork
       nanoidp-repository: ${{ github.repository }}
       nanoidp-ref: ${{ github.sha }}
-      recipes-ref: 0fa78ea435b7066a3a8a4e45f0ae100808815f6e  # v2
+      recipes-ref: b3e8ef3accf4356e7c9ec5657370b9c315a72219  # v3
